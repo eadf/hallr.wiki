@@ -17,7 +17,7 @@ There is currently no clear logic to what operation goes under what category, so
 * [Knife-Intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
 * [Select vertices until intersection](https://github.com/eadf/hallr/wiki/Select-vertices-until-intersection)
 * select end vertices
-* select collinear edges
+* [Select Collinear Edges](https://github.com/eadf/hallr/wiki/Select-collinear-edges)
 * [2d Centerline](https://github.com/eadf/hallr/wiki/2d-centerline)
 * [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
 * [Voronoi Mesh](https://github.com/eadf/hallr/wiki/Voronoi-Mesh)
