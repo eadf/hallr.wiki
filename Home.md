@@ -20,4 +20,4 @@ There is currently no clear logic to what operation goes under what category, so
 * select collinear edges
 * [2d Centerline](https://github.com/eadf/hallr/wiki/2d-centerline)
 * [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
-* voronoi mesh
+* [Voronoi Mesh](https://github.com/eadf/hallr/wiki/Voronoi-Mesh)
