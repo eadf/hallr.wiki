@@ -12,12 +12,12 @@ There is currently no clear logic to what operation goes under what category, so
 * delaunay triangulation
 
 ### Edit operations:
-* [2d-outline](https://github.com/eadf/hallr/wiki/2d-outline)
-* [2d-simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
-* [Knife-intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
+* [2d-Uutline](https://github.com/eadf/hallr/wiki/2d-outline)
+* [2d-Simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
+* [Knife-Intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
 * [Select vertices until intersection](https://github.com/eadf/hallr/wiki/Select-vertices-until-intersection)
 * select end vertices
 * select collinear edges
-* voronoi mesh
-* 2d centerline
+* [2d Centerline](https://github.com/eadf/hallr/wiki/2d-centerline)
 * [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
+* voronoi mesh
