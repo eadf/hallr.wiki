@@ -13,11 +13,11 @@ There is currently no clear logic to what operation goes under what category, so
 
 ### Edit operations:
 * [2d-outline](https://github.com/eadf/hallr/wiki/2d-outline)
-* 2d centerline
 * [2d-simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
-* [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
+* [Knife-intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
+* [Select vertices until intersection](https://github.com/eadf/hallr/wiki/Select-vertices-until-intersection)
 * select end vertices
 * select collinear edges
-* select vertices until intersection
-* [Knife-intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
 * voronoi mesh
+* 2d centerline
+* [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
