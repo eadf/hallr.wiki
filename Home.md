@@ -19,5 +19,5 @@ There is currently no clear logic to what operation goes under what category, so
 * select end vertices
 * select collinear edges
 * select vertices until intersection
-* knife intersect
+* [Knife-intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
 * voronoi mesh
