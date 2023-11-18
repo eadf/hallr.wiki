@@ -8,12 +8,12 @@ There is currently no clear logic to what operation goes under what category, so
 
 ### Object operations:
 * mesh toolpath generator
-* 2d simplify rdp
 * delaunay triangulation
-* 2d outline
-* 2d centerline
 
 ### Edit operations:
+* 2d outline
+* 2d centerline
+* 2d simplify rdp
 * Convex hull 2d
 * select end vertices
 * select collinear edges
