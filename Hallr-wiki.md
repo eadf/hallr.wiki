@@ -13,7 +13,7 @@ There is currently no clear logic to what operation goes under what category, so
 ### Edit operations:
 * [2d-outline](https://github.com/eadf/hallr/wiki/2d-outline)
 * 2d centerline
-* 2d simplify rdp
+* [2d-simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
 * Convex hull 2d
 * select end vertices
 * select collinear edges
