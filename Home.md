@@ -4,6 +4,7 @@ I will try to document the blender operations i've added here.
 
 First of all, the Object mode operations are stored under the Object->Convert menu.
 In Edit mode the operations are in a custom hallr context menu (right click).
+Most of these operations only works in the XY plane.
 There is currently no clear logic to what operation goes under what category, so expect this to change in the future.
 
 ### Object operations:
@@ -14,7 +15,7 @@ There is currently no clear logic to what operation goes under what category, so
 * [2d-outline](https://github.com/eadf/hallr/wiki/2d-outline)
 * 2d centerline
 * [2d-simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
-* Convex hull 2d
+* [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
 * select end vertices
 * select collinear edges
 * select vertices until intersection
