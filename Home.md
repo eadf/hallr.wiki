@@ -16,7 +16,7 @@ There is currently no clear logic to what operation goes under what category, so
 * [2d-Simplify-rdp](https://github.com/eadf/hallr/wiki/2d-simplify-rdp)
 * [Knife-Intersect](https://github.com/eadf/hallr/wiki/Knife-intersect)
 * [Select vertices until intersection](https://github.com/eadf/hallr/wiki/Select-vertices-until-intersection)
-* select end vertices
+* [select end vertices](https://github.com/eadf/hallr/wiki/Select-end-vertices)
 * [Select Collinear Edges](https://github.com/eadf/hallr/wiki/Select-collinear-edges)
 * [2d Centerline](https://github.com/eadf/hallr/wiki/2d-centerline)
 * [Sdf-mesh-2½D](https://github.com/eadf/hallr/wiki/Sdf-mesh-2%C2%BDD)
