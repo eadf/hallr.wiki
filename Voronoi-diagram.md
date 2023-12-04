@@ -9,4 +9,4 @@ Output:
 
 ![Voronoi output](https://github.com/eadf/hallr/assets/655495/025776b2-caed-456b-9070-e4006bfbecbd)
 
-You can use the "select end vertices" operation to select and remove the secondary edges connecting the Voronoi diagram to the surrounding closed loop.
+You can use the [select end vertices](https://github.com/eadf/hallr/wiki/Select-end-vertices) operation to select and remove the secondary edges connecting the Voronoi diagram to the surrounding closed loop.
