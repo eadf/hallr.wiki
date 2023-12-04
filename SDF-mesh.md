@@ -1,4 +1,4 @@
-This edit operation converts each input edge with a SDF capsule of predefined radius.
+This edit operation converts each input edge to a SDF capsule of predefined radius.
 
 Input:
 
