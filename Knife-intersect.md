@@ -6,3 +6,5 @@ This edit operation detects if connected 2d geometry intersects other connected 
 
 
 This operation also only work in the XY plane.
+
+Use the [Select-vertices-until-intersection](https://github.com/eadf/hallr/wiki/Select-vertices-until-intersection) operation to select (and remove) edges in between the intersections.
