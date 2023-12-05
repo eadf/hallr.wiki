@@ -10,7 +10,7 @@ It accepts loose lines and vertices, but the will have to be encircled by a loop
 
 Note that the operation uses all connected geometry, including the inside of 'a' in this example.
 
-This can easily be fixed manually using the "select_colinear_edges" operation:
+This can easily be fixed manually using the [Select-collinear-edges](https://github.com/eadf/hallr/wiki/Select-collinear-edges) operation:
 
 ![voronoi_mesh_cleanup](https://github.com/eadf/hallr/assets/655495/08ae5bf1-29a1-4cc5-8d4b-c8cfa857ab39)
 
