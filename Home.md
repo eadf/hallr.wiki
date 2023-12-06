@@ -24,3 +24,4 @@ There is currently no clear logic to what operation goes under what category, so
 * [Convex hull 2d](https://github.com/eadf/hallr/wiki/Convex-hull-2d)
 * [Voronoi Mesh](https://github.com/eadf/hallr/wiki/Voronoi-Mesh)
 * [Voronoi Diagram](https://github.com/eadf/hallr/wiki/Voronoi-diagram)
+* [Subdivide by length](https://github.com/eadf/hallr/wiki/Subdivide-by-length)
