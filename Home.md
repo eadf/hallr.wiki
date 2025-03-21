@@ -2,13 +2,13 @@
 
 I will try to document the blender operations i've added here.
 
-First of all, the Object mode operations are stored under the Object->Convert menu.
+First of all, the Object mode operations are stored in the layout sidebar (press ’N’).
 In Edit mode the operations are in a custom hallr context menu (right click).
 Most of these operations only works in the XY plane.
 There is currently no clear logic to what operation goes under what category, so expect this to change in the future.
 
 ### Object operations:
-* mesh toolpath generator
+* [mesh toolpath generator](https://github.com/eadf/hallr/wiki/mesh-toolpath-generator)
 * delaunay triangulation
 
 ### Edit operations:
