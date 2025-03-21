@@ -6,7 +6,7 @@ This is an experimental toolpath generator designed for CNC machining. While it 
 
 How to Use:
 
-  * Select a Mesh: Use the "Select Mesh" button to choose the 2D mesh you want to probe.
+  * Select a Mesh: Use the "Select Mesh" button to choose the 3D mesh you want to probe.
 
   * Define a Bounding Shape: Use the "Select Bounding Shape" button to specify a closed, 2D XY shape that will act as the boundary for the probing operation.
 
