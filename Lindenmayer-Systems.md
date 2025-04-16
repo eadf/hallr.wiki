@@ -13,7 +13,7 @@ It can create graphs like this dragon curve in 3d
 
 ![output](https://github.com/user-attachments/assets/78d3f6f5-3a20-48c7-8f80-37d5998889d1)
 
-If you use subdivide the edges, run vertex smooth and then use on of the sdf operations. 
+If you subdivide the edges, run vertex smooth and then use on of the sdf operations. 
 You can create images like this:
 
 ![0 1 13](https://github.com/user-attachments/assets/1624467d-6142-4c2f-988a-2a234680c109)
