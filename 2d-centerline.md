@@ -1,4 +1,5 @@
-This edit operation takes connected 2d (XY) geometry and calculates the median-axis/centerline. 
+This edit operation takes connected 2d (XY) geometry (in world coordinates) and calculates the median-axis/centerline.
+
 The centerline is offset in the Z axis based on the distance to the geometry:
 
 ![centerline_in](https://github.com/eadf/hallr/assets/655495/42aabc3e-feae-4edd-9af0-43e062570f9b)
