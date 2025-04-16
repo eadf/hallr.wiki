@@ -10,6 +10,8 @@ Output:
 
 Each edge of the centerline output is replaced with a SDF cone, where the radius of the cone endpoints is the absolute value of Z (Z.abs()).
 
+There are two possible sdf backends to select, [fast-surface-nets](https://crates.io/crates/fast-surface-nets) or [saft](https://crates.io/crates/saft)
+
 The resulting mesh will maintain the same 2D outline as the centerline input geometry.
 
 It's advisable to de-duplicate the vertices to ensure the mesh is watertight.
