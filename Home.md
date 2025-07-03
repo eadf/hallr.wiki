@@ -25,6 +25,6 @@ There is currently no clear logic to what operation goes under what category, so
 * [Voronoi Mesh](https://github.com/eadf/hallr/wiki/Voronoi-Mesh)
 * [Voronoi Diagram](https://github.com/eadf/hallr/wiki/Voronoi-diagram)
 * [Subdivide by length](https://github.com/eadf/hallr/wiki/Subdivide-by-length)
-
+* [Mesh cleanup](https://github.com/eadf/hallr/wiki/Mesh-cleanup)
 ### Scripting window
 * [Lindenmayer-Systems](https://github.com/eadf/hallr/wiki/Lindenmayer-Systems)
